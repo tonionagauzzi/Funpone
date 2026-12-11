@@ -25,8 +25,6 @@ Not only can it launch a browser, but it can also open various applications corr
 
 Funpone is available for Android only.
 
-On Android, an app can ask the launcher to pin a shortcut with any label, icon, and URL. iOS has no equivalent API: an app cannot add an icon to the home screen. Widgets and Controls can open a URL, but they are not the size of an app icon and do not feel like launching an app.
-
 iOS already covers the same use case with the built-in Shortcuts app, so a dedicated app is not needed:
 
 1. Open the Shortcuts app and create a new shortcut.
